@@ -56,10 +56,12 @@ Member
 4. Group Class Registration (member 5): cant register if the class is full (trigger) or if already registered
 
 Trainer
+
 5. Set Availability (trainer 1): add a time slot, it cant overlap with one the trainer already has
 6. Schedule View (trainer 2): the classes the trainer is teaching (uses the class_schedule view)
 
 Admin
+
 7. Room Booking (admin 3): move a class to a different room, no double booking and the room has to fit the class
 8. Class Management (admin 1, 2): create a class or change its time, the trainer has to be available and not teaching another class at that time
 
